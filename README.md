@@ -2,115 +2,119 @@
 
 A practical manual for working with me.
 
-This is not a demand that anyone adapt to me. It is a description of the conditions under which I think clearly, communicate well, and do good work — and an honest map of the situations where I become harder to work with. Read it as information, not as a list of requirements.
+Nobody has to adapt to me. This is just a description of when I do good work, and when I get harder to deal with. Take what's useful.
 
 ## TL;DR
 
 I work best when the goal is clear, the problem is interesting, and the next action is concrete.
 
 - Be direct. Say the actual thing.
-- Make the actual ask explicit. "Can you look at this?" can mean six different things.
+- Say what you want from me. "Can you look at this?" means six different things.
 - If it matters, write it down. Once, in one place.
-- Give me the reason, not just the task.
-- Use real deadlines, not "soon".
-- Intensity about an idea is not hostility toward a person.
+- Tell me why, not just what.
+- Real deadlines only.
+- If I'm intense about an idea, I'm not angry at you.
 
 ## How my attention works
 
-My attention is interest-driven. That does not mean I only do things I enjoy. It means novelty, difficulty, real stakes, and a clear outcome engage my brain far more reliably than routine, repetition, or loosely defined obligation.
+My attention is interest-driven. I don't only do things I enjoy, but novelty, difficulty, real stakes and a clear outcome get my brain going in a way that routine and vague obligation never do.
 
-When something clicks, I go deep, fast, and for a long time. I can hold a large system in my head, find the pattern, and stay with a hard problem well past the point where it stops being fun. When something feels underspecified, procedural, or disconnected from an outcome, starting becomes the hard part — not the work itself.
+When something clicks I go deep and fast, and I stay with it well past the point where it stops being fun. I can hold a big system in my head and find the shape of it. When work is underspecified or procedural, starting is the hard part. The work itself is usually fine once I'm in it.
 
-The failure mode is almost never that I stopped caring. It is friction at the boundary between intention and execution.
+If I've gone quiet on something, it's rarely because I stopped caring. It's the gap between deciding to do it and doing it.
 
-## Where I am strongest
+## Where I'm strongest
 
-- **Hard, unfamiliar problems.** No known answer, real difficulty. This is where I am worth the most.
-- **Real deadlines with real stakes.** Incidents, launches, anything with a countdown. Urgency is fuel.
-- **Debugging and root-causing.** A concrete broken thing with a findable cause and immediate feedback.
-- **Designing systems.** Holding the whole shape in mind, finding the boundaries, writing the plan.
+- Hard, unfamiliar problems. No known answer. This is where I'm worth the most.
+- Real deadlines with real stakes. Incidents, launches, anything with a countdown. Urgency helps me.
+- Debugging. A concrete broken thing with a findable cause and fast feedback.
+- Designing systems. Working out the boundaries, then writing the plan.
 
-If you want the best out of me, aim me at one of these and give me room.
+Point me at one of those and give me room.
 
-## Where I am weakest
+## Where I'm weak
 
-I would rather you know these up front than discover them.
+You'll find these out anyway, so here they are.
 
-- **Starting low-stimulation work.** Status updates, forms, admin. I know exactly what to do; the doing does not start. Structure helps more than reminders — a checklist, a short deadline, or someone expecting it.
-- **Small dropped details.** I see the architecture and miss the typo. I understand the plan and forget the one-line follow-up.
-- **Estimates.** My sense of elapsed time is unreliable. Numbers I give from intuition are worse than numbers I give after breaking the work down.
-- **Rabbit holes.** I can go deep on something adjacent and genuinely interesting while the actual priority sits still. Ask "is this the thing?" and I will answer honestly.
+**Starting boring work.** Status updates, forms, admin. I know exactly what to do and the doing doesn't start. A checklist, a short deadline, or somebody expecting it works better than reminders.
+
+**Small dropped details.** I'll see the architecture and miss the typo. I'll understand the plan and forget the one-line follow-up.
+
+**Estimates.** My sense of elapsed time is bad. Any number I give off the top of my head is worse than one I give after breaking the work down.
+
+**Rabbit holes.** I can go deep on something adjacent and interesting while the actual priority sits still. Ask me "is this the thing?" and you'll get an honest answer.
 
 ## Communication
 
-**What works well**
+Things that work:
 
-Direct language. I prefer clarity over cushioning. If something is wrong, blocked, late, risky, or annoying, say that plainly — I will not take it badly, and I will take it seriously.
+Direct language. I prefer clarity to cushioning. If something is wrong, blocked, late or annoying, say so. I won't take it badly and I will take it seriously.
 
-An explicit ask. "Please review this for correctness by Thursday" or "I need a yes or no" is far easier for me to act on than "can you take a look?".
+An explicit ask. "Review this for correctness by Thursday" or "I need a yes or no" is much easier to act on than "can you take a look?".
 
-Separating facts, opinions, and requests. When I can tell which part is evidence, which is interpretation, and which needs action from me, I respond to the right one.
+Separating fact from opinion from request. When I can tell which part is evidence, which is your read on it, and which needs me to do something, I respond to the right one.
 
-The reason behind it. I engage much harder when I understand what is being optimized. "The customer is blocked on this" works. "That's the process" mostly does not.
+The reason. I engage a lot harder when I know what we're optimizing for. "The customer is blocked" works. "That's the process" mostly doesn't.
 
-**What does not work well**
+Things that don't:
 
-Hints and implication. If the real issue has to be inferred from tone or subtext, there is a good chance I miss it or fix the wrong part. Say the actual thing.
+Hints. If the real issue has to be inferred from tone, there's a good chance I miss it or fix the wrong part. Say the actual thing.
 
-Long verbal instructions. I will follow them in the moment and still lose details later. This is not inattention; it is how my memory works.
+Long verbal instructions. I'll follow them in the moment and lose details later. That's how my memory works, and hearing it twice doesn't fix it. Writing it down does.
 
-Ambiguous ownership. If something is owned by everyone, I may not treat it as mine unless that has been said out loud.
+Ambiguous ownership. If something is owned by everyone, I might not treat it as mine until somebody says out loud that it is.
 
 ## Where things have to land
 
-I use external systems because memory is not one. One place per kind of thing:
+I run on external systems because my memory isn't one. One place per kind of thing:
 
-- **Work goes in a ticket.** If it is not written down somewhere durable, it is a conversation, not a commitment.
-- **Anything with a time goes in a calendar invite.** Not a message. Not "let's sync Thursday."
-- **Decisions and commitments go in writing** — a doc, an email, a comment on the ticket. Something we can both find in a month.
-- **Chat is fine for talking.** It is not a delivery mechanism. A request buried in a thread at 4pm on a Friday has a real chance of evaporating.
+- Work goes in a ticket. If it isn't written down somewhere durable, it's a conversation, not a commitment.
+- Anything with a time goes in a calendar invite. Not a message, not "let's sync Thursday".
+- Decisions and commitments go in writing. A doc, an email, a comment on the ticket. Something we can both find in a month.
+- Chat is fine for talking. It's a bad delivery mechanism. A request buried in a thread at 4pm on a Friday can evaporate.
 
-Please do not treat "I mentioned it once" as reliable delivery. That is a limitation of the channel, not a judgment about the person using it.
+Please don't treat "I mentioned it once" as reliable delivery. That's about the channel, not about you.
 
 ## Meetings
 
-I am useful in meetings that solve a problem, make a decision, review something concrete, or surface risk. I am much less useful in meetings that exist to keep everyone loosely synchronized.
+I'm useful in meetings that solve a problem, make a decision, review something concrete or surface a risk. I'm much less useful in meetings that exist to keep everyone loosely synchronized.
 
-What helps:
+Agenda, or at least the decision needed. No agenda, no meeting.
 
-- An agenda, or at least the decision needed. No agenda, no meeting — this is a norm, not a mood.
-- Async first. If it can be a doc or a thread, it is better as a doc or a thread.
-- Batching. Meetings clustered into blocks cost me a fraction of what the same meetings scattered across a day cost. Three thirty-minute meetings spread over eight hours can take the whole day.
-- Decisions, owners, and dates written down before the meeting ends.
+Async first. If it can be a doc or a thread, it's better as a doc or a thread.
 
-If I need a moment after an abrupt topic change, that pause is me switching models, not disengaging.
+Batch them. Meetings clustered into blocks cost me a fraction of what the same meetings scattered across a day cost. Three half-hour calls spread over eight hours can take the whole day.
+
+Decisions, owners and dates written down before the meeting ends.
+
+If the topic changes suddenly I might need a second. I'm switching models, still listening.
 
 ## Estimates and time
 
-Ask for estimates in a way that produces a usable number:
+Ask in a way that gets you a usable number:
 
-- Ask for a range and a confidence, not a date. "Two to five days, low confidence" is honest. "Wednesday" often is not.
+- Ask for a range and how confident I am, rather than a date. "Two to five days, low confidence" is honest. "Wednesday" often isn't.
 - Ask what would change it. I can usually name the unknown that dominates the estimate.
-- Prefer a checkpoint to a deadline on long work. "Show me where you are on Tuesday" catches drift early.
-- Ask me to break it down until the pieces are a day or less. My estimates get dramatically better on the other side of that.
+- On long work, ask for a checkpoint. "Show me where you are on Tuesday" catches drift early.
+- Make me break it down until the pieces are a day or less. My estimates get much better on the other side of that.
 
-If a date is real, say so and say why. I will treat a real constraint very differently from an invented one.
+If a date is real, say so and say why. I treat a real constraint very differently from an invented one.
 
 ## Detail and quality
 
-I reason well about systems and unevenly about details, especially on repetitive work. This is why I prefer to work in systems that catch mistakes rather than rely on anyone's attention holding out.
+I reason well about systems and unevenly about details, especially on repetitive work. So I'd rather work in a setup that catches mistakes than rely on anyone's attention holding out, mine included.
 
-What helps: checklists, written acceptance criteria, an explicit definition of done, and a second pass for details after the main thinking is finished. Automation over vigilance, every time.
+Checklists, written acceptance criteria, a clear definition of done, and a second pass for details once the main thinking is finished. Automate the check wherever we can.
 
-If you catch a small mistake in my work, just tell me. It is genuinely useful and I will not be wounded by it.
+If you catch a small mistake in my work, just tell me. It's useful and I won't be wounded.
 
 ## Feedback
 
-Direct, specific, actionable. Early rather than accumulated.
+Direct, specific, actionable, and early rather than saved up.
 
 Useful:
 
-- "This section is too abstract — add a concrete example."
+- "This section is too abstract. Add a concrete example."
 - "You interrupted twice in that meeting. Let people finish."
 - "This works, but the maintenance cost is too high because of X."
 
@@ -120,81 +124,69 @@ Not useful:
 - "This feels off."
 - "You should know what I mean."
 
-If I am being too blunt, too persistent, or too detailed, say so in the moment. When I am focused on the content I may not register the social effect fast enough, and I would much rather be told than have someone quietly write me off.
+If I'm being too blunt, too persistent or too detailed, say it at the time. When I'm focused on the content I don't always clock the social effect fast enough, and I'd much rather be told than have someone quietly write me off.
 
 ## Disagreement
 
-I get attached to a line of reasoning when I think the logic matters. From outside, that can look like stubbornness. It is usually me trying to make the tradeoff explicit.
+I get attached to a line of reasoning when I think the logic matters. From the outside that can look like stubbornness. Usually I'm trying to get the tradeoff stated out loud.
 
-What helps:
+Bring it back to the goal. Name the tradeoff we're actually choosing between. Ask what evidence would change my mind, because I'll answer that honestly. And timebox it: if we're stuck, we're stuck, so decide and move.
 
-- Bring it back to the goal.
-- Name the tradeoff we are actually choosing between.
-- Ask what evidence would change my mind. I will answer, and I mean it.
-- Timebox it. If we are stuck, we are stuck; decide and move.
+I don't need people to agree with me. I do need to understand what we're optimizing for. "We're choosing a different constraint" lands very differently from "you're wrong".
 
-I do not need people to agree with me. I do need to understand what is being optimized. "We are choosing a different constraint" lands very differently from "you are wrong."
-
-I also talk too much about things I find interesting, and sometimes jump in before someone has finished — usually because I will lose the thought otherwise. That is on me to manage, and it is completely fine to cut me off: "short version?", "let me finish my thought", "I need a decision, not the model."
+I also talk too long about things I find interesting, and I jump in before people have finished, usually because I'll lose the thought otherwise. That's mine to manage. It's completely fine to cut me off: "short version?", "let me finish", "I need a decision, not the whole model".
 
 ## Environment
 
-Noise costs me more attention than I would like. In a room with competing conversations, I am not being distant — I am often genuinely unable to follow what is being said.
+Noise costs me more attention than I'd like. In a room with competing conversations I often can't follow what's being said. I'm not being distant.
 
-- Headphones on usually means deep work. It is a signal, not a snub.
-- For anything complex or important, a quiet room beats an open floor by a wide margin.
-- Camera-off or walking calls often make me a better listener, not a worse one.
+Headphones on usually means deep work. Interrupt me if you need to, but that's the signal.
+
+For anything complex or important, a quiet room beats an open floor.
+
+Camera off, or a walking call, often makes me a better listener.
 
 ## How I hand work out
 
-The same things that help me apply when I am on the other side of it.
+Same things, from the other side.
 
-- I will give you the problem and the outcome, not a list of chores.
-- I will tell you what "done" looks like and which constraints are real.
-- I will tell you the why. If I have not, ask — I have probably skipped a step I thought was obvious.
-- I will not hold hidden expectations. If I have not said it, you are not being measured on it.
-- I would rather you ask an obvious question than guess. Guessing is more expensive than asking.
+- You'll get the problem and the outcome, not a list of chores.
+- I'll tell you what done looks like and which constraints are real.
+- I'll tell you why. If I haven't, ask, because I've probably skipped something I assumed was obvious.
+- I don't hold hidden expectations. If I haven't said it, you're not being measured on it.
+- Ask me the obvious question rather than guessing. Guessing costs more.
 
 ## How I review code
 
-- I care about correctness, failure modes, interfaces, and what this costs to operate a year from now. I will push hard there.
-- I do not care about style a formatter can settle. If we are arguing about it, we should be automating it instead.
-- I mark comments as blocking or not. If I have not said blocking, it is a suggestion and you can ignore it.
-- My review comments are terse for speed, not disdain. If one reads as sharp, assume brevity and tell me.
-- If a review is urgent, say so. Otherwise assume within a day, and ping me again if it slips — that is a normal and welcome thing to do.
+- I care about correctness, failure modes, interfaces, and what this costs to run in a year. I'll push hard there.
+- I don't care about style a formatter can settle. If we're arguing about it we should be automating it.
+- I mark comments blocking or not. If I didn't say blocking, it's a suggestion and you can ignore it.
+- My comments are short because I'm moving fast. If one reads as sharp, tell me.
+- If a review is urgent, say so. Otherwise assume a day, and chase me if it slips. Chasing me is fine and it works.
 
-## If I am stuck
+## If I'm stuck
 
-If I am circling, delaying, or quietly avoiding something, these work:
+If I'm circling, delaying or quietly avoiding something:
 
 - Ask me what the next physical action is.
-- Pair for twenty minutes. It is remarkably effective and I will not find it patronising.
+- Pair with me for twenty minutes. It works, and I won't find it patronizing.
 - Cut the scope, or ask for a rough first pass instead of a finished one.
-- Give a short, real deadline with a person waiting at the end of it.
-- Ask what part feels unclear, pointless, or risky. Usually one of those three is the blocker.
+- Give me a short deadline with a person waiting at the end of it.
+- Ask which part feels unclear, pointless or risky. It's usually one of those three.
 
-## What I am responsible for
+## What I'm responsible for
 
-None of this transfers the work of dealing with me onto other people.
-
-You can expect me to:
-
-- Own what I commit to, and say early when I cannot.
-- Ask when I notice ambiguity instead of guessing.
-- Repair it when I have been too blunt, too intense, or too absent.
-- Keep maintaining the systems that make me reliable.
+None of this hands the work of dealing with me to somebody else. You can expect me to own what I commit to and say early when I can't, ask when I spot ambiguity instead of guessing, apologize properly when I've been too blunt or too absent, and keep maintaining the systems that make me reliable.
 
 ## Best defaults
-
-If in doubt:
 
 - Write it down.
 - Be direct.
 - Make the next action concrete.
-- Explain the why.
+- Say why.
 - Use real deadlines.
 - Give feedback early.
-- Assume intensity is focus, not aggression.
-- Ask for the short version whenever you need it.
+- Assume intensity is focus.
+- Ask for the short version whenever you want it.
 
-The goal is straightforward: fewer hidden expectations, fewer dropped details, better work, less friction.
+Fewer hidden expectations, fewer dropped details, better work, less friction.
