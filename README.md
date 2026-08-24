@@ -4,6 +4,26 @@ A practical manual for working with me.
 
 Nobody has to adapt to me. This is just a description of when I do good work, and when I get harder to deal with. Take what's useful.
 
+## Contents
+
+- [TL;DR](#tldr)
+- [How my attention works](#how-my-attention-works)
+- [Where I'm strongest](#where-im-strongest)
+- [Where I'm weak](#where-im-weak)
+- [Communication](#communication)
+- [Where things have to land](#where-things-have-to-land)
+- [Meetings](#meetings)
+- [Estimates and time](#estimates-and-time)
+- [Detail and quality](#detail-and-quality)
+- [Feedback](#feedback)
+- [Disagreement](#disagreement)
+- [Environment](#environment)
+- [How I hand work out](#how-i-hand-work-out)
+- [How I review code](#how-i-review-code)
+- [If I'm stuck](#if-im-stuck)
+- [What I'm responsible for](#what-im-responsible-for)
+- [Best defaults](#best-defaults)
+
 ## TL;DR
 
 I work best when the goal is clear, the problem is interesting, and the next action is concrete.
